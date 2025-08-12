@@ -19,3 +19,21 @@ tokenize encode "Hello World"
 
 tokenize decode -3 72 101 108 108 111 32 87 111 114 108 100 -4
 ```
+
+## Sample Outputs
+
+### Encode
+
+```bash
+󱞪 tokenize encode 'Hello World'
+Input: Hello World
+Output:  -3 72 101 108 108 111 32 87 111 114 108 100 -4
+```
+
+### Decode
+
+```bash
+󱞪 tokenize decode -3 72 101 108 108 111 32 87 111 114 108 100 -4
+Input: -3,72,101,108,108,111,32,87,111,114,108,100,-4
+Output: Hello World
+```
