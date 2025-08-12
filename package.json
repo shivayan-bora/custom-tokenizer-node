@@ -1,0 +1,26 @@
+{
+  "name": "custom-tokenizer-node",
+  "version": "1.0.0",
+  "description": "This is a simple character by character tokenizer that tokenizes individual characters into their ascii value and we can decode them back to the characters as well.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "tokenize": "index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivayan-bora/custom-tokenizer-node.git"
+  },
+  "keywords": [
+    "genai",
+    "llm",
+    "tokenizer",
+    "node"
+  ],
+  "author": "Shivayan Bora",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shivayan-bora/custom-tokenizer-node/issues"
+  },
+  "homepage": "https://github.com/shivayan-bora/custom-tokenizer-node#readme"
+}
